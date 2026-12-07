@@ -1,0 +1,37 @@
+{
+  "name": "com.puzzlecraftgames.firebasekit",
+  "version": "1.0.0",
+  "displayName": "Firebase Kit",
+  "description": "One simple API for Firebase Analytics, Crashlytics and Cloud Messaging in Unity. Starts Firebase for you, queues calls made before it is ready, checks your config files and SDKs in a setup window, and logs ad revenue from Ads & IAP Kit.\n\nFirebase SDKs are optional: install only the ones you use.",
+  "unity": "2022.3",
+  "documentationUrl": "https://github.com/kuntal-gupta/firebasekit/blob/main/Documentation~/SetupGuide.md",
+  "changelogUrl": "https://github.com/kuntal-gupta/firebasekit/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/kuntal-gupta/firebasekit/blob/main/LICENSE.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kuntal-gupta/firebasekit.git"
+  },
+  "author": {
+    "name": "PuzzleCraft Games",
+    "email": "support@puzzlecraftgames.com"
+  },
+  "keywords": [
+    "firebase",
+    "analytics",
+    "crashlytics",
+    "crash reporting",
+    "cloud messaging",
+    "fcm",
+    "push notifications",
+    "consent",
+    "ad revenue"
+  ],
+  "category": "Services",
+  "samples": [
+    {
+      "displayName": "Basic Integration",
+      "description": "A drop-in script with buttons that log events, set user properties, record a test exception and subscribe to a push topic.",
+      "path": "Samples~/BasicIntegration"
+    }
+  ]
+}

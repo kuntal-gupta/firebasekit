@@ -1,0 +1,22 @@
+{
+    "name": "FirebaseKit.Runtime",
+    "rootNamespace": "FirebaseKit",
+    "references": [
+        "AdsIAPKit.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        { "name": "com.google.firebase.app",          "expression": "12.0.0", "define": "FIREBASE_APP_ENABLED" },
+        { "name": "com.google.firebase.analytics",    "expression": "12.0.0", "define": "FIREBASE_ANALYTICS_ENABLED" },
+        { "name": "com.google.firebase.crashlytics",  "expression": "12.0.0", "define": "FIREBASE_CRASHLYTICS_ENABLED" },
+        { "name": "com.google.firebase.messaging",    "expression": "12.0.0", "define": "FIREBASE_MESSAGING_ENABLED" },
+        { "name": "com.puzzlecraftgames.adsiapkit",   "expression": "2.5.0",  "define": "FIREBASEKIT_ADSIAPKIT" }
+    ],
+    "noEngineReferences": false
+}
