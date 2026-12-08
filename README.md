@@ -76,6 +76,23 @@ FirebaseManager.OnInitFailed += reason => Debug.LogWarning(reason);
 
 Values can be `int`, `long`, `float`, `double`, `bool` (sent as 1 or 0), `string` or an enum (sent as its name).
 
+## Scripting define
+
+While Firebase Kit is installed, it adds the `FIREBASE_KIT` scripting define for Android, iOS and Standalone, and it removes it just before the package is uninstalled. Wrap your game's Firebase Kit calls in it, so removing the package only turns them off:
+
+```csharp
+#if FIREBASE_KIT
+using FirebaseKit;
+#endif
+
+public static void LevelDone(int level)
+{
+#if FIREBASE_KIT
+    AnalyticsKit.LogLevelEnd($"level_{level}", success: true);
+#endif
+}
+```
+
 ## Settings
 
 **Tools → Firebase Kit → Setup Window** edits `Assets/Resources/FirebaseKit/FirebaseKitSettings.asset`:

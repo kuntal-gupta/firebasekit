@@ -5,6 +5,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Added
+- The `FIREBASE_KIT` scripting define is added for Android, iOS and Standalone while the package is installed and removed just before it is uninstalled, so game code can wrap Firebase Kit calls in `#if FIREBASE_KIT`.
+
 ## [1.0.0] - 2026-12-07
 
 ### Added

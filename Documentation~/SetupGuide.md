@@ -112,6 +112,10 @@ Avoid counting revenue twice:
 - Turn **off** Ads & IAP Kit's own **Log Ad Revenue To Firebase** (Ads tab → General Settings). The setup window warns when both are on.
 - If your AdMob app is linked to Firebase, AdMob already sends `ad_impression` for AdMob ads. Leave this setting off in that case.
 
+## 9. Scripting define
+
+Firebase Kit adds the `FIREBASE_KIT` scripting define for Android, iOS and Standalone when it is installed, and removes it just before it is uninstalled. You never set it by hand. Put every line of game code that names a Firebase Kit type (the `using FirebaseKit;` too) inside `#if FIREBASE_KIT`, with a fallback in `#else` where a value is returned. Then removing the package turns those calls off and the game still compiles.
+
 ## Troubleshooting
 
 | Problem | Fix |
