@@ -24,7 +24,7 @@ Firebase Analytics, Crashlytics and Cloud Messaging for Unity games, with nothin
 **Package Manager → + → Add package from git URL…**
 
 ```
-https://github.com/kuntal-gupta/firebasekit.git#v1.0.0
+https://github.com/kuntal-gupta/firebasekit.git#v1.1.0
 ```
 
 Or add it to `Packages/manifest.json`:
@@ -32,12 +32,12 @@ Or add it to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.puzzlecraftgames.firebasekit": "https://github.com/kuntal-gupta/firebasekit.git#v1.0.0"
+    "com.puzzlecraftgames.firebasekit": "https://github.com/kuntal-gupta/firebasekit.git#v1.1.0"
   }
 }
 ```
 
-The `#v1.0.0` tag pins a release; leave it out to follow `main`.
+The `#v1.1.0` tag pins a release; leave it out to follow `main`.
 
 Then add the Firebase SDK (see the [Setup Guide](Documentation~/SetupGuide.md#2-add-the-firebase-sdk)) and open **Tools → Firebase Kit → Setup Window**, which creates the settings asset and shows what is missing.
 

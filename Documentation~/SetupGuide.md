@@ -7,13 +7,13 @@ This guide takes you from an empty project to Analytics, Crashlytics and push no
 **Package Manager → + → Add package from git URL…**
 
 ```
-https://github.com/kuntal-gupta/firebasekit.git#v1.0.0
+https://github.com/kuntal-gupta/firebasekit.git#v1.1.0
 ```
 
 Or in `Packages/manifest.json`:
 
 ```json
-"com.puzzlecraftgames.firebasekit": "https://github.com/kuntal-gupta/firebasekit.git#v1.0.0"
+"com.puzzlecraftgames.firebasekit": "https://github.com/kuntal-gupta/firebasekit.git#v1.1.0"
 ```
 
 The kit compiles without Firebase. Until the SDK is in, every call is safe and does nothing.
